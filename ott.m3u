@@ -365,3 +365,5 @@ http://38.52.208.106:8000/play/a02r/index.m3u8
 http://38.52.208.106:8000/play/a045/index.m3u8
 #EXTINF:-1 group-title="-",Warner
 http://38.52.208.106:8000/play/a03s/index.m3u8
+#EXTINF:-1 group-title="-",Foxsv
+http://200.57.28.141:8540/play/a0k6
