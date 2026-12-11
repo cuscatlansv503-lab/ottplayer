@@ -1,129 +1,147 @@
 #EXTM3U
-#EXTINF:-1 group-title="-",4 RED TV
-http://45.239.31.254:8000/play/a01f/index.m3u8
-#EXTINF:-1 group-title="-",7 TVN
-http://45.239.31.254:8000/play/a02p/index.m3u8
-#EXTINF:-1 group-title="-",8 MEGA
-http://45.239.31.254:8000/play/a00v/index.m3u8
-#EXTINF:-1 group-title="-",AA3cine
-http://45.239.31.254:8000/play/a00b/index.m3u8
-#EXTINF:-1 group-title="-",AMERICA SPORT
-http://45.239.31.254:8000/play/a02e/index.m3u8
-#EXTINF:-1 group-title="-",AVI
-http://45.239.31.254:8000/play/a004/index.m3u8
-#EXTINF:-1 group-title="-",AVI ACTION 
-http://45.239.31.254:8000/play/a002/index.m3u8
-#EXTINF:-1 group-title="-",AVI CONCERT
-http://45.239.31.254:8000/play/a01n/index.m3u8
-#EXTINF:-1 group-title="-",AVI HORIZON
-http://45.239.31.254:8000/play/a01j/index.m3u8
-#EXTINF:-1 group-title="-",AVI REWINDS
-http://45.239.31.254:8000/play/a007/index.m3u8
-#EXTINF:-1 group-title="-",Bein Sport
-http://45.239.31.254:8000/play/a01o/index.m3u8
-#EXTINF:-1 group-title="-",CAMARA DE DIPUTADOS
-http://45.239.31.254:8000/play/a02d/index.m3u8
-#EXTINF:-1 group-title="-",CANAL 13
-http://45.239.31.254:8000/play/a02t/index.m3u8
-#EXTINF:-1 group-title="-",CINE HISPANO
-http://45.239.31.254:8000/play/a025/index.m3u8
-#EXTINF:-1 group-title="-",CLICK TV
-http://45.239.31.254:8000/play/a020/index.m3u8
-#EXTINF:-1 group-title="-",COMEDY CHANNEL
-http://45.239.31.254:8000/play/a00o/index.m3u8
-#EXTINF:-1 group-title="-",Caracola TV
-http://45.239.31.254:8000/play/a00p/index.m3u8
-#EXTINF:-1 group-title="-",Cine Argentino
-http://45.239.31.254:8000/play/a00g/index.m3u8
-#EXTINF:-1 group-title="-",Cine Clic City
-http://45.239.31.254:8000/play/a008/index.m3u8
-#EXTINF:-1 group-title="-",Cocina Familiar
-http://45.239.31.254:8000/play/a00m/index.m3u8
-#EXTINF:-1 group-title="-",DODO TV
-http://45.239.31.254:8000/play/a02o/index.m3u8
-#EXTINF:-1 group-title="-",DW ESPAÃOL
-http://45.239.31.254:8000/play/a00n/index.m3u8
-#EXTINF:-1 group-title="-",ENLACE HD
-http://45.239.31.254:8000/play/a02g/index.m3u8
-#EXTINF:-1 group-title="-",EUROCHANEL
-http://45.239.31.254:8000/play/a00f/index.m3u8
-#EXTINF:-1 group-title="-",FEEL HISTORIA
-http://45.239.31.254:8000/play/a010/index.m3u8
-#EXTINF:-1 group-title="-",FEEL OESTE
-http://45.239.31.254:8000/play/a02w/index.m3u8
-#EXTINF:-1 group-title="-",FEEL SALVAJE
-http://45.239.31.254:8000/play/a02x/index.m3u8
-#EXTINF:-1 group-title="-",FRANCIA 24
-http://45.239.31.254:8000/play/a028/index.m3u8
-#EXTINF:-1 group-title="-",GARAJE TV
-http://45.239.31.254:8000/play/a01m/index.m3u8
-#EXTINF:-1 group-title="-",Hola tv
-http://45.239.31.254:8000/play/a029/index.m3u8
-#EXTINF:-1 group-title="-",ITV DEPORTES
-http://45.239.31.254:8000/play/a022/index.m3u8
-#EXTINF:-1 group-title="-",Karavana
-http://45.239.31.254:8000/play/a01d/index.m3u8
-#EXTINF:-1 group-title="-",Kool Music
-http://45.239.31.254:8000/play/a01c/index.m3u8
-#EXTINF:-1 group-title="-",MIRAITV
-http://45.239.31.254:8000/play/a00r/index.m3u8
-#EXTINF:-1 group-title="-",MY TIME
-http://45.239.31.254:8000/play/a01t/index.m3u8
-#EXTINF:-1 group-title="-",NATURE TIME
-http://45.239.31.254:8000/play/a01l/index.m3u8
-#EXTINF:-1 group-title="-",NOVELISIMA
-http://45.239.31.254:8000/play/a01h/index.m3u8
-#EXTINF:-1 group-title="-",NTV
-http://45.239.31.254:8000/play/a02q/index.m3u8
-#EXTINF:-1 group-title="-",ORIGEN TV
-http://45.239.31.254:8000/play/a023/index.m3u8
-#EXTINF:-1 group-title="-",PITUFO TV
-http://45.239.31.254:8000/play/a001/index.m3u8
-#EXTINF:-1 group-title="-",PURA NOTICIA
-http://45.239.31.254:8000/play/a01z/index.m3u8
-#EXTINF:-1 group-title="-",Pasiones
-http://45.239.31.254:8000/play/a027/index.m3u8
-#EXTINF:-1 group-title="-",PrimeTimePlus
-http://45.239.31.254:8000/play/a00c/index.m3u8
-#EXTINF:-1 group-title="-",REDBULL TV
-http://45.239.31.254:8000/play/a01r/index.m3u8
-#EXTINF:-1 group-title="-",REWIND
-http://45.239.31.254:8000/play/a026/index.m3u8
-#EXTINF:-1 group-title="-",Retrocine
-http://45.239.31.254:8000/play/a01e/index.m3u8
-#EXTINF:-1 group-title="-",Rural
-http://45.239.31.254:8000/play/a00s/index.m3u8
-#EXTINF:-1 group-title="-",TELESUR
-http://45.239.31.254:8000/play/a02m/index.m3u8
-#EXTINF:-1 group-title="-",TELETRACK
-http://45.239.31.254:8000/play/a02c/index.m3u8
-#EXTINF:-1 group-title="-",TEVEX 
-http://45.239.31.254:8000/play/a01y/index.m3u8
-#EXTINF:-1 group-title="-",TRACE SPORT
-http://45.239.31.254:8000/play/a02a/index.m3u8
-#EXTINF:-1 group-title="-",TV CHILE
-http://45.239.31.254:8000/play/a021/index.m3u8
-#EXTINF:-1 group-title="-",TV SENADO
-http://45.239.31.254:8000/play/a024/index.m3u8
-#EXTINF:-1 group-title="-",TVR
-http://45.239.31.254:8000/play/a01x/index.m3u8
-#EXTINF:-1 group-title="-",TeVeKids
-http://45.239.31.254:8000/play/a00j/index.m3u8
-#EXTINF:-1 group-title="-",WARZONE
-http://45.239.31.254:8000/play/a00i/index.m3u8
-#EXTINF:-1 group-title="-",X-TimeBioInternacional
-http://45.239.31.254:8000/play/a00k/index.m3u8
-#EXTINF:-1 group-title="-",XTimePlus
-http://45.239.31.254:8000/play/a009/index.m3u8
-#EXTINF:-1 group-title="-",ZANIME
-http://45.239.31.254:8000/play/a00h/index.m3u8
-#EXTINF:-1 group-title="-",ZKIDS
-http://45.239.31.254:8000/play/a003/index.m3u8
-#EXTINF:-1 group-title="-",ZMUSIC
-http://45.239.31.254:8000/play/a018/index.m3u8
-#EXTINF:-1 group-title="-",ZTV2
-http://45.239.31.254:8000/play/a00y/index.m3u8
-#EXTINF:-1 group-title="-",sporting
-http://45.239.31.254:8000/play/a02v/index.m3u8
-#EXTINF:-1 group-title="-",ultra Familia
-http://45.239.31.254:8000/play/a00d/index.m3u8
+#EXTINF:-1 group-title="-",A&E
+http://200.62.140.170:8000/play/a005
+#EXTINF:-1 group-title="-",AMC
+http://200.62.140.170:8000/play/a01h
+#EXTINF:-1 group-title="-",AMC Series
+http://200.62.140.170:8000/play/a03m
+#EXTINF:-1 group-title="-",ATV
+http://200.62.140.170:8000/play/a03f
+#EXTINF:-1 group-title="-",AXN HD
+http://200.62.140.170:8000/play/a02l
+#EXTINF:-1 group-title="-",America TV HD
+http://200.62.140.170:8000/play/a00b
+#EXTINF:-1 group-title="-",Animal Planet
+http://200.62.140.170:8000/play/a02e
+#EXTINF:-1 group-title="-",CNN EspaÃ¦ol
+http://200.62.140.170:8000/play/a01d
+#EXTINF:-1 group-title="-",Canal 13 HD
+http://200.62.140.170:8000/play/a01m
+#EXTINF:-1 group-title="-",Canal 24 Horas
+http://200.62.140.170:8000/play/a02z
+#EXTINF:-1 group-title="-",Canal N
+http://200.62.140.170:8000/play/a034
+#EXTINF:-1 group-title="-",Cartoon Network HD
+http://200.62.140.170:8000/play/a01y
+#EXTINF:-1 group-title="-",Cartoonito
+http://200.62.140.170:8000/play/a01l
+#EXTINF:-1 group-title="-",Cinecanal HD
+http://200.62.140.170:8000/play/a02u
+#EXTINF:-1 group-title="-",DHE HD
+http://200.62.140.170:8000/play/a032
+#EXTINF:-1 group-title="-",Discovery Channel  HD
+http://200.62.140.170:8000/play/a02f
+#EXTINF:-1 group-title="-",Discovery H&H
+http://200.62.140.170:8000/play/a014
+#EXTINF:-1 group-title="-",Discovery Kids HD
+http://200.62.140.170:8000/play/a01j
+#EXTINF:-1 group-title="-",Discovery Turbo
+http://200.62.140.170:8000/play/a01f
+#EXTINF:-1 group-title="-",Discovery World HD
+http://200.62.140.170:8000/play/a01u
+#EXTINF:-1 group-title="-",Disney Channel
+http://200.62.140.170:8000/play/a02m
+#EXTINF:-1 group-title="-",Disney Jr.
+http://200.62.140.170:8000/play/a01e
+#EXTINF:-1 group-title="-",Distrito Comedia
+http://200.62.140.170:8000/play/a03i
+#EXTINF:-1 group-title="-",ESPN 2 HD
+http://200.62.140.170:8000/play/a024
+#EXTINF:-1 group-title="-",ESPN 3 HD
+http://200.62.140.170:8000/play/a01w
+#EXTINF:-1 group-title="-",ESPN 4 HD
+http://200.62.140.170:8000/play/a02n
+#EXTINF:-1 group-title="-",ESPN 5 HD
+http://200.62.140.170:8000/play/a007
+#EXTINF:-1 group-title="-",ESPN 6 HD
+http://200.62.140.170:8000/play/a01n
+#EXTINF:-1 group-title="-",ESPN 7 HD
+http://200.62.140.170:8000/play/a02j
+#EXTINF:-1 group-title="-",ESPN HD
+http://200.62.140.170:8000/play/a009
+#EXTINF:-1 group-title="-",ESPN Premium HD
+http://200.62.140.170:8000/play/a029
+#EXTINF:-1 group-title="-",Exitosa TV
+http://200.62.140.170:8000/play/a035
+#EXTINF:-1 group-title="-",FX HD
+http://200.62.140.170:8000/play/a02o
+#EXTINF:-1 group-title="-",Global
+http://200.62.140.170:8000/play/a03c
+#EXTINF:-1 group-title="-",Golden HD
+http://200.62.140.170:8000/play/a00x
+#EXTINF:-1 group-title="-",HBO Family HD
+http://200.62.140.170:8000/play/a02a
+#EXTINF:-1 group-title="-",HBO HD
+http://200.62.140.170:8000/play/a01t
+#EXTINF:-1 group-title="-",HBO POP HD
+http://200.62.140.170:8000/play/a025
+#EXTINF:-1 group-title="-",HBO Xtreme HD
+http://200.62.140.170:8000/play/a02b
+#EXTINF:-1 group-title="-",History 2
+http://200.62.140.170:8000/play/a00y
+#EXTINF:-1 group-title="-",History Channel HD
+http://200.62.140.170:8000/play/a02g
+#EXTINF:-1 group-title="-",ID HD
+http://200.62.140.170:8000/play/a031
+#EXTINF:-1 group-title="-",Kanal D Drama
+http://200.62.140.170:8000/play/a012
+#EXTINF:-1 group-title="-",L1
+http://200.62.140.170:8000/play/a03b
+#EXTINF:-1 group-title="-",L1 MAX
+http://200.62.140.170:8000/play/a03a
+#EXTINF:-1 group-title="-",Las Estrellas HD
+http://200.62.140.170:8000/play/a02v
+#EXTINF:-1 group-title="-",Latina
+http://200.62.140.170:8000/play/a00c
+#EXTINF:-1 group-title="-",MTV HD
+http://200.62.140.170:8000/play/a02y
+#EXTINF:-1 group-title="-",Movistar Deportes
+http://200.62.140.170:8000/play/a033
+#EXTINF:-1 group-title="-",Nat Geo HD
+http://200.62.140.170:8000/play/a02h
+#EXTINF:-1 group-title="-",Nick Jr.
+http://200.62.140.170:8000/play/a019
+#EXTINF:-1 group-title="-",Nickelodeon HD
+http://200.62.140.170:8000/play/a026
+#EXTINF:-1 group-title="-",Nuestra Tele
+http://200.62.140.170:8000/play/a03l
+#EXTINF:-1 group-title="-",Panamericana
+http://200.62.140.170:8000/play/a01a
+#EXTINF:-1 group-title="-",Pasiones HD
+http://200.62.140.170:8000/play/a022
+#EXTINF:-1 group-title="-",RPP
+http://200.62.140.170:8000/play/a039
+#EXTINF:-1 group-title="-",Sony HD
+http://200.62.140.170:8000/play/a02k
+#EXTINF:-1 group-title="-",Sony Movies
+http://200.62.140.170:8000/play/a01k
+#EXTINF:-1 group-title="-",Star Channel HD
+http://200.62.140.170:8000/play/a02p
+#EXTINF:-1 group-title="-",Studio Universal HD
+http://200.62.140.170:8000/play/a004
+#EXTINF:-1 group-title="-",TNT HD
+http://200.62.140.170:8000/play/a02i
+#EXTINF:-1 group-title="-",TNT Novelas HD
+http://200.62.140.170:8000/play/a01v
+#EXTINF:-1 group-title="-",TNT SPORTS
+http://200.62.140.170:8000/play/a030
+#EXTINF:-1 group-title="-",TNT Series HD
+http://200.62.140.170:8000/play/a01q
+#EXTINF:-1 group-title="-",TNT Sports Premiun HD
+http://200.62.140.170:8000/play/a023
+#EXTINF:-1 group-title="-",TV PerÅ
+http://200.62.140.170:8000/play/a042
+#EXTINF:-1 group-title="-",Teleamazonas
+http://200.62.140.170:8000/play/a03q
+#EXTINF:-1 group-title="-",Telemundo
+http://200.62.140.170:8000/play/a03r
+#EXTINF:-1 group-title="-",Tlnovelas 
+http://200.62.140.170:8000/play/a020
+#EXTINF:-1 group-title="-",Tooncast
+http://200.62.140.170:8000/play/a03s
+#EXTINF:-1 group-title="-",Warner Channel
+http://200.62.140.170:8000/play/a02w
+#EXTINF:-1 group-title="-",Willax
+http://200.62.140.170:8000/play/a036
+#EXTINF:-1 group-title="-",Zona Latina
+http://200.62.140.170:8000/play/a00s
